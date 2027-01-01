@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+# Shell scripts fetched by curl (mbv integration setup), not pages.
+Disallow: /setup
+Disallow: /cli_setup
+Sitemap: https://markdownbetterview.com/sitemap-index.xml
